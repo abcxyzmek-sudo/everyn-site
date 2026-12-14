@@ -1,0 +1,8 @@
+guide-src.txt
+shot.js
+*.png
+*.log
+.env*
+secrets/
+*.key
+*.pem
