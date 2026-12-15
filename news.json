@@ -1,0 +1,136 @@
+{
+ "discord": "https://discord.gg/39D9hyu7xx",
+ "site": "https://abcxyzmek-sudo.github.io/everyn-site/",
+ "entries": [
+  {
+   "id": 1,
+   "date": "2026-12-12",
+   "tab": "announce",
+   "kind": "Launch",
+   "short": "Welcome!",
+   "pt": "Everyn SMP Is Live!",
+   "h1": "Welcome to Everyn SMP",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🎉",
+     "heading": "Launch day",
+     "p": "Everyn SMP opened on Saturday 12 Dec at 1:15 PM Sydney time. Welcome, and thanks for playing!"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "date": "2026-12-13",
+   "tab": "patch",
+   "kind": "Feature",
+   "short": "Quality of Life",
+   "pt": "Quality of Life Update!",
+   "h1": "Quality of Life Update",
+   "live": true,
+   "sections": [
+    {
+     "icon": "✨",
+     "heading": "Little things that add up",
+     "bullets": [
+      "**/trash:** bin items you don't want.",
+      "**Two homes:** every player now gets two.",
+      "**Item clear:** dropped items on the ground are cleared every 2 hours.",
+      "**Smelter's Pick:** smelts ore as you mine."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "date": "2026-12-14",
+   "tab": "patch",
+   "kind": "Feature",
+   "short": "Mythic Rituals",
+   "pt": "Mythic Rituals Update!",
+   "h1": "Mythic Rituals Update",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🔮",
+     "heading": "Rituals",
+     "p": "Mythic rituals got a few new rules.",
+     "bullets": [
+      "**5 online, 2 teams:** a mythic ritual needs at least 5 players online from 2 or more teams.",
+      "**Discord alerts:** ritual starts are announced in Discord.",
+      "**Mythic enchants:** updated, including higher caps on key weapons."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "date": "2026-12-15",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "Claims & Chat",
+   "pt": "Claims, Chat and Combat Polish!",
+   "h1": "Claims, Chat & Combat Polish",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🛡️",
+     "heading": "Claims that are easy to read",
+     "bullets": [
+      "**Clean borders:** one outline: green for your team, red for everyone else, following the ground in caves.",
+      "**Claim name on the top bar:** see \"Your Team's Claim\" or whose land you're standing on."
+     ]
+    },
+    {
+     "icon": "💬",
+     "heading": "Team chat and locator",
+     "bullets": [
+      "**Team chat:** use `/tc`, `/teammsg` or `/tm`. Messages show in green.",
+      "**Locator bar:** see where your teammates are."
+     ]
+    },
+    {
+     "icon": "⚡",
+     "heading": "Better teleporting and combat",
+     "bullets": [
+      "**/tpa:** 3 seconds for the first 1,000 blocks, a little longer with distance, 20 seconds at most.",
+      "**Mobs:** no longer put you in combat.",
+      "**Anti-cheat:** stronger protection against cheating.",
+      "**Fix:** solved a rare error when teleporting while alone."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "date": "2026-12-15",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "Fixes & Picks",
+   "pt": "Fixes and Smelter's Pick Upgrade!",
+   "h1": "Fixes & Smelter's Pick Upgrade",
+   "live": false,
+   "sections": [
+    {
+     "icon": "🌳",
+     "heading": "Fixes",
+     "bullets": [
+      "**Heart of the Forest:** fells the whole tree again, tops included.",
+      "**Locator bar:** shows your teammates only.",
+      "**Graves:** the self-destruct timer pauses while the owner is offline."
+     ]
+    },
+    {
+     "icon": "⛏️",
+     "heading": "Smelter's Pick",
+     "bullets": [
+      "**Ore XP:** ores give the same XP as a furnace.",
+      "**Glass:** sand smelts to glass as you mine.",
+      "**Metal blocks:** raw metal blocks become full blocks.",
+      "**Flame puff:** a small flame and crackle on every smelt."
+     ]
+    }
+   ]
+  }
+ ]
+}
