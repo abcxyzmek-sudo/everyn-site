@@ -109,7 +109,7 @@
    "short": "Fixes & Picks",
    "pt": "Fixes and Smelter's Pick Upgrade!",
    "h1": "Fixes & Smelter's Pick Upgrade",
-   "live": false,
+   "live": true,
    "sections": [
     {
      "icon": "🌳",
@@ -117,7 +117,8 @@
      "bullets": [
       "**Heart of the Forest:** fells the whole tree again, tops included.",
       "**Locator bar:** shows your teammates only.",
-      "**Graves:** the self-destruct timer pauses while the owner is offline."
+      "**Graves:** the self-destruct timer pauses while the owner is offline.",
+    "**Mob health:** you can see mob health again (e.g. in Jade). Player health stays hidden."
      ]
     },
     {
