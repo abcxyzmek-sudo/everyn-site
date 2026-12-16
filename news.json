@@ -206,6 +206,32 @@
      ]
     }
    ]
+  },
+  {
+   "id": 8,
+   "date": "2026-12-16",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "New News",
+   "pt": "A New /news Screen!",
+   "h1": "New News Screen",
+   "live": true,
+   "sections": [
+    {
+     "icon": "📰",
+     "heading": "/news has a new look",
+     "bullets": [
+      "**Tabs:** patch notes and announcements.",
+      "**Reading pane:** pick an update and scroll through it.",
+      "**Buttons:** jump to our Discord or website."
+     ]
+    },
+    {
+     "icon": "🤝",
+     "heading": "Team kills",
+     "p": "Killing a teammate or ally (with friendly fire on) now gives nothing: no kill, death, XP or head."
+    }
+   ]
   }
  ]
 }
