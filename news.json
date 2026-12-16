@@ -173,6 +173,39 @@
      ]
     }
    ]
+  },
+  {
+   "id": 7,
+   "date": "2026-12-16",
+   "tab": "patch",
+   "kind": "Fixes",
+   "short": "Menu Fixes",
+   "pt": "Menu Fixes and Spawn Protection!",
+   "h1": "Menu Fixes & Spawn Protection",
+   "live": true,
+   "sections": [
+    {
+     "icon": "📜",
+     "heading": "Menus",
+     "bullets": [
+      "**Mouse:** clicking through menus no longer snaps your cursor to the middle.",
+      "**Top Teams:** numbers and rank badges line up.",
+      "**Members:** green dot for online, yellow for offline."
+     ]
+    },
+    {
+     "icon": "🏆",
+     "heading": "Team Score",
+     "p": "Top Teams now ranks by a Team Score out of 1000: blocks mined, mob kills, levels, skill levels and player kills."
+    },
+    {
+     "icon": "🛡️",
+     "heading": "Spawn protection",
+     "bullets": [
+      "**10 seconds** of protection when you join or respawn. It ends if you attack."
+     ]
+    }
+   ]
   }
  ]
 }
