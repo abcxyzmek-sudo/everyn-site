@@ -118,7 +118,7 @@
       "**Heart of the Forest:** fells the whole tree again, tops included.",
       "**Locator bar:** shows your teammates only.",
       "**Graves:** the self-destruct timer pauses while the owner is offline.",
-    "**Mob health:** you can see mob health again (e.g. in Jade). Player health stays hidden."
+      "**Mob health:** you can see mob health again (e.g. in Jade). Player health stays hidden."
      ]
     },
     {
@@ -129,6 +129,47 @@
       "**Glass:** sand smelts to glass as you mine.",
       "**Metal blocks:** raw metal blocks become full blocks.",
       "**Flame puff:** a small flame and crackle on every smelt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "date": "2026-12-16",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "Menus & Locks",
+   "pt": "New Menus and Ritual Tool Buffs!",
+   "h1": "New Menus, Tool Buffs & Fixes",
+   "live": true,
+   "sections": [
+    {
+     "icon": "📜",
+     "heading": "Menus",
+     "bullets": [
+      "**New look:** Skills, Recipe Book, Trash and Ender Chest menus.",
+      "**/news:** patch notes in game.",
+      "**Rituals:** the list shows the real ingredient amounts."
+     ]
+    },
+    {
+     "icon": "⛏️",
+     "heading": "Ritual tools",
+     "bullets": [
+      "**+5,000 durability** on the Amethyst Pickaxe, Vein of Fortune, Smelter's Pick, Heart of the Forest and Earthshaker, and every one you own is repaired.",
+      "**Locked enchants:** ritual and mythic items can't be put in a grindstone.",
+      "**No accidental breaking:** tools stop at 1 durability."
+     ]
+    },
+    {
+     "icon": "🔧",
+     "heading": "Changes",
+     "bullets": [
+      "**Blaze spawners** can't be destroyed.",
+      "**/tpa** takes at least 5 seconds.",
+      "**Fortune** is capped at III, except the Vein of Fortune.",
+      "**Sonic Crossbow** cooldown is now 40 seconds.",
+      "**Nether** ores are hidden from x-ray."
      ]
     }
    ]
