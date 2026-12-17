@@ -232,6 +232,26 @@
      "p": "Killing a teammate or ally (with friendly fire on) now gives nothing: no kill, death, XP or head."
     }
    ]
+  },
+  {
+   "id": 9,
+   "date": "2026-12-17",
+   "tab": "patch",
+   "kind": "Fixes",
+   "short": "Wider News",
+   "pt": "Wider /news Screen!",
+   "h1": "Wider News Screen",
+   "live": true,
+   "sections": [
+    {
+     "icon": "📰",
+     "heading": "/news",
+     "bullets": [
+      "**Wider:** the list and the post sit side by side, with less scrolling.",
+      "**Fixed:** the screen no longer breaks apart if you use a custom font pack."
+     ]
+    }
+   ]
   }
  ]
 }
