@@ -252,6 +252,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": 10,
+   "date": "2026-12-20",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "Team Vault & Fixes",
+   "pt": "Team Vault + Fixes!",
+   "h1": "Team Vault, Tags and Fixes",
+   "live": true,
+   "sections": [
+    {
+     "icon": "📦",
+     "heading": "Team Vault",
+     "bullets": [
+      "**New:** `/tvault` opens one shared chest for your whole team. Any member can use it.",
+      "**Safe:** it can't be opened in combat, and two people can use it at once without duping.",
+      "**Disband:** if the team disbands, the items go to the last member."
+     ]
+    },
+    {
+     "icon": "🏷️",
+     "heading": "Cosmetics",
+     "bullets": [
+      "**Wardrobe:** `/wardrobe` now shows Tags only for now."
+     ]
+    },
+    {
+     "icon": "🔧",
+     "heading": "Fixes",
+     "bullets": [
+      "**Ender pearls:** stacks no longer refill themselves in your hotbar after each throw, like vanilla. The pearl combat cooldown is gone.",
+      "**Claims:** your own team's base now says (unprotected) too when it has no upkeep, not only enemies.",
+      "**Fortune V:** the Vein of Fortune now gives its extra drops on every ore in a vein mine, diamonds included.",
+      "**Weapons:** daggers and longswords are removed from loot."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "date": "2026-12-20",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "New Wardrobe & Anvil",
+   "pt": "New Wardrobe + Anvil Fix!",
+   "h1": "New Wardrobe Look and Anvil Fix",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🏷️",
+     "heading": "Wardrobe",
+     "bullets": [
+      "**New look:** `/wardrobe` now matches the rest of our menus.",
+      "**Tags:** pick your tag from the new screen. Wings are still hidden for now."
+     ]
+    },
+    {
+     "icon": "🔨",
+     "heading": "Anvil",
+     "bullets": [
+      "**No more Too Expensive:** the anvil no longer stops you at 40 levels. You pay the real cost.",
+      "**Same rules:** stacks are still blocked, and Density III stays the cap."
+     ]
+    }
+   ]
   }
  ]
 }
