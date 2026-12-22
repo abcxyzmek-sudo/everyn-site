@@ -318,6 +318,31 @@
      ]
     }
    ]
+  },
+  {
+   "id": 12,
+   "date": "2026-12-22",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "Allies & Fair Play",
+   "pt": "Allies, News and Fair Play!",
+   "h1": "Allies, News & Fair Play",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🛠️",
+     "heading": "Small fixes",
+     "bullets": [
+      "**Ally settings:** a new gear button in your team's Allies list opens that ally's settings.",
+      "**/news:** the scrollbar is fixed."
+     ]
+    },
+    {
+     "icon": "⛏️",
+     "heading": "Fair play",
+     "p": "Stronger anti-xray in the Nether, all the way up to the roof."
+    }
+   ]
   }
  ]
 }
