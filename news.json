@@ -343,6 +343,31 @@
      "p": "Stronger anti-xray in the Nether, all the way up to the roof."
     }
    ]
+  },
+  {
+   "id": 13,
+   "date": "2026-12-23",
+   "tab": "patch",
+   "kind": "Update",
+   "short": "Grindstone",
+   "pt": "Grindstone + Thunderfall",
+   "h1": "Grindstone and Thunderfall",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🛠",
+     "heading": "Grindstone",
+     "bullets": [
+      "**Mini ritual items** can now be disenchanted in a grindstone (on their own).",
+      "**Vein of Fortune** keeps its Fortune V."
+     ]
+    },
+    {
+     "icon": "⚡",
+     "heading": "Thunderfall",
+     "p": "Thunderfall now has Density V."
+    }
+   ]
   }
  ]
 }
