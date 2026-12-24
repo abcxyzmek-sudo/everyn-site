@@ -368,6 +368,28 @@
      "p": "Thunderfall now has Density V."
     }
    ]
+  },
+  {
+   "id": 14,
+   "date": "2026-12-24",
+   "tab": "patch",
+   "kind": "Fix",
+   "short": "Small Fixes",
+   "pt": "Christmas Eve Fixes!",
+   "h1": "Christmas Eve Fixes",
+   "live": true,
+   "sections": [
+    {
+     "icon": "🛠️",
+     "heading": "Small fixes",
+     "bullets": [
+      "**Anvil:** jobs that cost 40+ levels now show the real cost instead of \"Too Expensive!\".",
+      "**Name tags:** players wearing wings show their name tag properly again.",
+      "**Daily restarts:** the server now saves fully just before restarting.",
+      "**Crash fix:** fixed a rare crash when shift-clicking in a chest."
+     ]
+    }
+   ]
   }
  ]
 }
